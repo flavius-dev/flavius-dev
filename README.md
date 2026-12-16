@@ -14,6 +14,10 @@ An offline network forensics workstation for PCAP and PCAPNG files.
   </a>
 </p>
 
+<p align="center">
+  <img src="assets/pipeline.svg" width="100%" alt="Pipeline: PCAP, SHA-256, TShark and Zeek, correlation, detection, report">
+</p>
+
 - TShark and Zeek analysis, with links between their results labeled by certainty
 - Explainable detection rules, [evaluated on public captures](https://github.com/flavius-dev/NetForensics/blob/main/docs/EVALUATION.md),
   false alarms included
